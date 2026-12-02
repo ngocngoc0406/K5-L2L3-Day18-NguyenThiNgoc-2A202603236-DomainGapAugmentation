@@ -1,0 +1,10 @@
+{
+  "note": "Kết hợp hai thay đổi có ích: ảnh thật lặp 3 lần (thu8) và synth ban ngày không sương (thu7), kỳ vọng AP50 thật cao hơn cả hai.",
+  "real": 3,
+  "synth": {"count": 100, "night": 0, "fog": 0},
+  "augment": {"fliplr": 0.5, "hsv_h": 0.015, "hsv_s": 0.5, "hsv_v": 0.4, "translate": 0.1, "scale": 0.4},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu4, lặp 30 ảnh thật 3 lần (90 lượt thật so với 100 synth) để model nhìn ảnh thật nhiều hơn, kỳ vọng AP50 thật tăng, nhất là person.",
+  "real": 3,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5, "hsv_h": 0.015, "hsv_s": 0.5, "hsv_v": 0.4, "translate": 0.1, "scale": 0.4},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

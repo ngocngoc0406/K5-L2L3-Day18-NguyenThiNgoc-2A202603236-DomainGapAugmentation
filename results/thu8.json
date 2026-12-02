@@ -1,0 +1,86 @@
+{
+  "name": "thu8",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ thu4, lặp 30 ảnh thật 3 lần (90 lượt thật so với 100 synth) để model nhìn ảnh thật nhiều hơn, kỳ vọng AP50 thật tăng, nhất là person.",
+    "real": 3,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.4
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 61,
+  "labels": "9d5929654f23",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 28,
+        "tp": 12,
+        "fp": 10,
+        "ap50": 48.7,
+        "recall": 42.9,
+        "precision": 54.5
+      },
+      "car": {
+        "support": 112,
+        "tp": 70,
+        "fp": 17,
+        "ap50": 73.6,
+        "recall": 62.5,
+        "precision": 80.5
+      },
+      "all": {
+        "support": 140,
+        "tp": 82,
+        "fp": 27,
+        "ap50": 61.1,
+        "recall": 58.6,
+        "precision": 75.2
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 2,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 91.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 3,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 94.1
+      }
+    }
+  }
+}

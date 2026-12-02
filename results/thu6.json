@@ -1,0 +1,90 @@
+{
+  "name": "thu6",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ thu4, tạo một bản sao đổi phong cách FDA cho ảnh synth để mượn màu ảnh thật, kỳ vọng thu hẹp domain gap.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.4
+    },
+    "offline": {
+      "copies": 1,
+      "style": "fda",
+      "apply_to": "synth"
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 100
+  },
+  "device": "0",
+  "train_seconds": 63,
+  "labels": "9d5929654f23",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 28,
+        "tp": 7,
+        "fp": 4,
+        "ap50": 37.9,
+        "recall": 25.0,
+        "precision": 63.6
+      },
+      "car": {
+        "support": 112,
+        "tp": 65,
+        "fp": 27,
+        "ap50": 65.4,
+        "recall": 58.0,
+        "precision": 70.7
+      },
+      "all": {
+        "support": 140,
+        "tp": 72,
+        "fp": 31,
+        "ap50": 51.7,
+        "recall": 51.4,
+        "precision": 69.9
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 1,
+        "ap50": 99.6,
+        "recall": 92.3,
+        "precision": 96.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 95.8,
+        "precision": 97.9
+      }
+    }
+  }
+}
